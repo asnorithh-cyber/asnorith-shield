@@ -7,7 +7,7 @@
 set -euo pipefail
 
 # Set this to wherever you host this project (or export ASNORITH_REPO_URL).
-REPO_URL="${ASNORITH_REPO_URL:-https://github.com/asnorith-technologies/asnorith-shield.git}"
+REPO_URL="${ASNORITH_REPO_URL:-https://github.com/asnorithh-cyber/asnorith-shield.git}"
 INSTALL_DIR="/opt/asnorith-shield"
 
 C1='\033[38;5;45m'
