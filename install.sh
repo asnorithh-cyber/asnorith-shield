@@ -2,7 +2,7 @@
 # ==============================================================================
 # Asnorith Shield — Automated Installer / Updater / Uninstaller
 # Copyright (c) 2026 Asnorith Technologies
-# Based on ArixShield Lite, Copyright (c) Mudit Kumar Prajapati (MIT License)
+# Thanks to mudit kumar
 # ==============================================================================
 set -euo pipefail
 
@@ -57,8 +57,8 @@ EOF_SVC
 
 do_install() {
     echo -e "\n${C1}◆ Installing Asnorith Shield (XDP / eBPF DDoS Mitigator)...${NC}"
-    if [[ -x /usr/local/bin/arixshield ]]; then
-        echo -e "${C2}● Legacy ArixShield Lite detected. Both attach XDP to the same NIC, so only one can run.${NC}"
+    if [[ -x /usr/local/bin/ICONIC]]; then
+        echo -e "${C2}● . Both attach XDP to the same NIC, so only one can run.${NC}"
         echo -e "${C2}  Uninstall the old one first (its installer --uninstall) to avoid conflicts.${NC}"
         read -rp "Continue anyway? [y/N]: " cont
         [[ "${cont:-n}" =~ ^[Yy]$ ]] || exit 1
