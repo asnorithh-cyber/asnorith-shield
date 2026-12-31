@@ -1,7 +1,6 @@
 // SPDX-License-Identifier: MIT
 // Asnorith Shield — High-Speed XDP / eBPF DDoS Mitigator & UDP Packet Filter
 // Copyright (c) 2026 Asnorith Technologies
-// Based on ArixShield Lite, Copyright (c) Mudit Kumar Prajapati (MIT License)
 
 #include <linux/bpf.h>
 #include <linux/if_ether.h>
