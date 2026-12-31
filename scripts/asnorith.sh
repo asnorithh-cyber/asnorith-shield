@@ -2,7 +2,6 @@
 # ==============================================================================
 # Asnorith Shield — XDP / eBPF DDoS Mitigator & Live Graph Monitor
 # Copyright (c) 2026 Asnorith Technologies
-# Based on ArixShield Lite, Copyright (c) Mudit Kumar Prajapati (MIT License)
 # ==============================================================================
 set -euo pipefail
 
